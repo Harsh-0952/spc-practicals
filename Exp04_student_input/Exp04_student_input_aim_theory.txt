@@ -1,0 +1,34 @@
+EXPERIMENT NO. 4
+========================================
+AIM: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+CONCEPT USED (THEORY):
+
+- Variables & Data Types (char, int, float): Used to store different types of student data in memory—a character array (char name[50]) for the name, an integer (int age) for age, and floating-point variables (float m1, m2, m3) for marks.
+
+- scanf() Function: A standard input function from <stdio.h> used to read values entered by the user from the keyboard.
+
+- Format Specifiers (%s, %d, %f): Placeholders used in scanf() and printf() to handle specific data types (%s for string/name, %d for integer/age, and %f for decimal marks).
+
+- Formatted Output (\n, \t, %.2f): Escape sequences like \n (new line) and \t (horizontal tab), along with precision specifiers like %.2f (two decimal places), help display output neatly on the screen.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named student_details.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code for User Input and Formatted Output
+
+(The program code for this experiment is in the file Exp04_student_input.c)
+
+Step 3: Understand How Input and Formatting Work
+
+- Address-of Operator (&): Used before age, m1, m2, and m3 in scanf() to store user input at their memory locations. Notice name does not need & because an array name already points to its starting memory address.
+
+- Alignment with \t and %.2f: Tab spaces (\t) align all colons cleanly in a column, and %.2f formats marks to two decimal places.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute the code.
+
+- Enter a name, age, and three subject marks in the console window to view the formatted report.

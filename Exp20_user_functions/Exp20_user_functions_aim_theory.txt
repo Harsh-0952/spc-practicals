@@ -1,0 +1,70 @@
+EXPERIMENT NO. 20
+========================================
+AIM: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+CONCEPT USED (THEORY):
+
+1. User-Defined Functions in C
+
+A user-defined function groups a specific task into a reusable block of code with its own name, return type, and parameters. Breaking a program into functions keeps main() clean and readable. Each function requires:
+
+- Function Declaration (Prototype): Written above main() to inform the compiler of the function's return type and parameters.
+
+- Function Call: Written inside main() to run the function with actual input values.
+
+- Function Definition: Written below main() containing the actual logic.
+
+2. Logic for (a) Calculating Factorial (long int factorial(int n))
+
+The factorial of a non-negative integer n (written as n!) is the product of all positive integers from 1 to n (n! = 1 \times 2 \times 3 \times \dots \times n, with 0! = 1). A simple for loop multiplies numbers from 1 to n into a long int variable fact and returns the result.
+
+3. Logic for (b) Checking Prime Number (int isPrime(int n))
+
+A prime number is an integer greater than 1 that has no positive divisors other than 1 and itself. The function tests divisibility from 2 up to n / 2 using the modulus operator (n % i == 0) and returns 1 if prime or 0 if not prime.
+
+4. Logic for (c) Swapping Two Numbers (void swap(int a, int b))
+
+Swapping exchanges the values of two variables using a temporary variable temp:
+
+C
+
+temp = a;
+
+a = b;
+
+b = temp;
+
+Using call-by-value with a void return type keeps the code beginner-friendly without needing pointers, printing the swapped values directly inside the swap() function.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named user_defined_functions.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code for All Three User-Defined Functions
+
+(The program code for this experiment is in the file Exp20_user_functions.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Part (a) Walkthrough (factorial(5)):fact starts at 1. The for loop multiplies 1 * 1 = 1, 1 * 2 = 2, 2 * 3 = 6, 6 * 4 = 24, and 24 * 5 = 120. The function returns 120 to main().
+
+Part (b) Walkthrough (isPrime(17)):
+
+Since 17 > 1, the loop checks i from 2 to 8 (17 / 2). None of those numbers divide 17 evenly (17 % i != 0), so the function returns 1, and main() prints 17 is a Prime number..
+
+Part (c) Walkthrough (swap(10, 25)):
+
+Inside swap(), a receives 10 and b receives 25.
+
+- temp = a saves 10 in temp.
+
+- a = b sets a to 25.
+
+- b = temp sets b to 10.
+
+- It prints After swapping : x = 25, y = 10.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute user_defined_functions.c. Enter sample numbers for each section in the console window to verify all three functions.

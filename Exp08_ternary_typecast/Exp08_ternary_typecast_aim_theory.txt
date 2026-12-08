@@ -1,0 +1,34 @@
+EXPERIMENT NO. 8
+========================================
+AIM: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+CONCEPT USED (THEORY):
+
+- Ternary Operator (? :): A compact conditional operator that works on three operands using the syntax condition ? expression_if_true : expression_if_false. Nested ternary expressions can compare three numbers in a single line without if-else statements.
+
+- Type Casting (Type Conversion): Converting a value from one data type to another:
+
+- Implicit Type Casting: Automatic conversion performed by the compiler (for example, converting a char to its ASCII int value or promoting an int to float).
+
+- Explicit Type Casting: Manual conversion forced by placing the target data type in parentheses before a variable or expression, such as (float)a / b or (int)price.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named ternary_typecast.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using Ternary Operator and Type Casting
+
+(The program code for this experiment is in the file Exp08_ternary_typecast.c)
+
+Step 3: Understand How Ternary and Type Casting Work
+
+- Nested Ternary Logic: First (a > b) checks whether a is larger than b. If true, (a > c) ? a : c picks the larger between a and c; otherwise, (b > c) ? b : c picks the larger between b and c.
+
+- Type Conversion Behavior: Casting (float)a / b prevents integer truncation so 15 / 4 gives 3.75 instead of 3. Casting (int)65.75 drops .75 to give 65, and casting 66 to char prints 'B' based on the ASCII table.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute ternary_typecast.c.
+
+- Enter three integers in the console window to view both the maximum value and the type casting results.

@@ -1,0 +1,60 @@
+EXPERIMENT NO. 30
+========================================
+AIM: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPT USED (THEORY):
+
+1. Strings and <string.h> Header File
+
+In C, a string is a one-dimensional character array terminated by a null character ('\0'). Including the <string.h> library provides ready-made functions to measure, copy, join, compare, and reverse strings without writing manual character-by-character loops.
+
+2. Key In-Built String Functions Used
+
+- strlen(str): Returns the total number of characters in str (excluding the ending '\0' null character).
+
+- strcpy(dest, src): Copies the contents of string src into string dest, overwriting any previous data in dest.
+
+- strcat(str1, str2): Appends (concatenates) str2 to the end of str1 and stores the combined string inside str1.
+
+- strcmp(str1, str2): Compares str1 and str2 character by character using ASCII values. It returns 0 if both strings are identical, a negative value if str1 < str2, and a positive value if str1 > str2.
+
+- strrev(str): Reverses the characters of str in place (supported in standard Windows/MinGW compilers like Code::Blocks).
+
+3. Menu-Driven Control (do-while Loop + switch-case)
+
+- A do-while loop keeps displaying the menu options (1 to 6) until the user chooses 6. Exit.
+
+- A switch (choice) statement branches directly to the selected string operation.
+
+4. Simplified Single-Function Design
+
+All five string operations run inside a single main() function using simple char arrays (str1[100], str2[100], copyStr[100]) without pointers or extra helper functions.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named string_functions_menu.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using <string.h> and switch-case
+
+(The program code for this experiment is in the file Exp30_string_functions.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+- Choice 1 (strlen with "Chitkara"): strlen("Chitkara") counts the 8 characters (C-h-i-t-k-a-r-a) before '\0' and stores len = 8, printing Length of "Chitkara" = 8.
+
+- Choice 2 (strcpy with "Programming"): strcpy(copyStr, str1) copies "Programming" along with its null terminator into copyStr, so both str1 and copyStr hold "Programming".
+
+- Choice 3 (strcat with "Hello" and "World"): strcat(str1, str2) attaches "World" immediately after "Hello" inside str1, producing "HelloWorld".
+
+- Choice 4 (strcmp with "Code" and "Code"): Every character matches ('C'=='C', 'o'=='o', 'd'=='d', 'e'=='e'), so strcmp() returns 0 and prints Both strings are EQUAL..
+
+- Choice 5 (strrev with "Computer"): strrev(str1) swaps characters from both ends inward ('C' with 'r', 'o' with 'e', etc.), turning str1 into "retupmoC".
+
+- Choice 6 (Exit): Matches case 6:, prints the exit message, and makes the loop condition choice != 6 false to end the program cleanly.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute string_functions_menu.c. Test options 1 through 5 in the console window, then enter 6 to exit cleanly.
+
+4

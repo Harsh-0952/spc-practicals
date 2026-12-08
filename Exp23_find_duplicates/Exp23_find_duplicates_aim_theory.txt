@@ -1,0 +1,76 @@
+EXPERIMENT NO. 23
+========================================
+AIM: Practice while an array of integers is given, find all duplicates in the array.
+
+CONCEPT USED (THEORY):
+
+1. One-Dimensional Integer Array (int arr[50])
+
+An integer array stores multiple numbers in sequential memory slots indexed from 0 to n - 1. Duplicate elements are numbers that appear two or more times inside the same array.
+
+2. Nested Loops (while and for) for Pairwise Comparison
+
+To find duplicate values without sorting or extra helper functions, each element arr[i] is compared against all elements that appear after it (arr[j], where j starts at i + 1 and runs up to n - 1).
+
+3. Avoiding Repeated Printing (visited[50] Flag Array)
+
+If a number appears three times (for example, 4, 4, 4), a simple comparison would print 4 more than once. Maintaining a simple integer array visited[50] initialized to 0 marks already-checked duplicate positions as 1 so each duplicate value is printed only once.
+
+4. Tracking Whether Any Duplicate Exists (found Flag)
+
+An integer variable found = 0 is set to 1 as soon as the first duplicate is discovered. If found remains 0 after scanning the entire array, the program displays a clear message stating that no duplicates were found.
+
+5. Simplified Single-Function Design
+
+The entire logic runs inside main() using basic loops, simple arrays, and if conditions without pointers or extra user-defined functions.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named find_duplicates_array.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using while Loop and Arrays
+
+(The program code for this experiment is in the file Exp23_find_duplicates.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Sample Input (n = 7, Array = {4, 2, 7, 4, 8, 2, 4}):
+
+Initially, visited[] = {0, 0, 0, 0, 0, 0, 0} and found = 0.
+
+- Pass 1 (i = 0, arr[0] = 4):
+
+- visited[0] is 0, so count starts at 1.
+
+- Inner while loop (j = 1 to 6) finds matches at j = 3 (arr[3] = 4) and j = 6 (arr[6] = 4).
+
+- count becomes 3, and visited[3] and visited[6] are set to 1.
+
+- Since count > 1, it prints 4 (repeated 3 times) and sets found = 1.
+
+- Pass 2 (i = 1, arr[1] = 2):
+
+- visited[1] is 0, so count starts at 1.
+
+- Inner while loop finds a match at j = 5 (arr[5] = 2).
+
+- count becomes 2, and visited[5] is set to 1.
+
+- Since count > 1, it prints 2 (repeated 2 times).
+
+- Pass 3 (i = 2, arr[2] = 7):
+
+- No matching elements found (count = 1), so nothing is printed.
+
+- Pass 4 (i = 3, arr[3] = 4):
+
+- visited[3] is already 1, so it is skipped without printing 4 a second time.
+
+- Passes 5–7 (i = 4, 5, 6):
+
+- arr[4] = 8 has count = 1 (not printed), while i = 5 and i = 6 are already marked visited = 1 and skipped.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute find_duplicates_array.c. Enter the number of elements and integers containing repeated values in the console window to see all duplicates listed cleanly.

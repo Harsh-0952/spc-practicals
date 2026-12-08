@@ -1,0 +1,60 @@
+EXPERIMENT NO. 18
+========================================
+AIM: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+CONCEPT USED (THEORY):
+
+1. Fibonacci Series Generation (for Loop)
+
+A sequence starting with 0 and 1 where every next term is the sum of the two preceding terms (next = first + second). Running a for loop 10 times prints the first 10 terms sequentially.
+
+2. Sum of Even Numbers (i += 2 or i % 2 == 0)
+
+Even numbers are integers divisible by 2 (2, 4, 6, 8, ...). A loop from 2 up to N with step i += 2 directly adds every even number into an accumulator variable sum.
+
+3. Jump Statements in Loops (break, continue, goto)
+
+- break: Immediately terminates the enclosing loop and jumps to the first statement after the loop.
+
+- continue: Skips the remaining statements in the current iteration and jumps straight to the next iteration of the loop.
+
+- goto: Transfers program control unconditionally to a user-defined label: within the same function.
+
+4. Simplified Single-Program Structure
+
+All three sub-parts—(a), (b), and (c)—are combined inside a single simplified main() function without extra user-defined functions so you can compile and run everything in one go.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named loops_jump_statements.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code for Parts (a), (b), and (c)
+
+(The program code for this experiment is in the file Exp18_loops_jumps.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Part (a) Walkthrough (First 10 Fibonacci Numbers):
+
+The for loop runs from i = 1 to 10. Starting with 0 and 1, each pass prints first and shifts values forward (next = first + second), printing 0 1 1 2 3 5 8 13 21 34.
+
+Part (b) Walkthrough (Sum of Even Numbers Till N = 10):
+
+The loop starts at i = 2 and increments by 2 (2, 4, 6, 8, 10). Adding them step-by-step gives 2 + 4 + 6 + 8 + 10 = 30.
+
+Part (c) Walkthrough (continue, break, and goto):
+
+- When i = 1 and i = 2, it prints Number: 1 and Number: 2.
+
+- When i = 3, continue skips printf("Number: %d\n", i) and jumps to i = 4.
+
+- When i = 4 and i = 5, it prints Number: 4 and Number: 5.
+
+- When i = 6, break exits the for loop immediately (numbers 7 to 10 never run).
+
+- Finally, goto end_label; jumps directly to end_label: and prints the closing message.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute loops_jump_statements.c. Enter 10 for N when prompted in the console window to see all three outputs clearly.

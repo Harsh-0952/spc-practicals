@@ -1,0 +1,52 @@
+EXPERIMENT NO. 1
+========================================
+AIM: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+CONCEPT USED (THEORY): 
+
+- C Compiler (GCC): Software that converts C source code into machine-understandable executable instructions (0s and 1s) so the system can run the program.
+
+- IDE (Code::Blocks): An Integrated Development Environment that brings together a text editor, compiler, and output console in one application for easy coding and testing.
+
+- Preprocessor Directive (#include <stdio.h>): Tells the compiler to attach the Standard Input/Output header file before compilation so built-in printing functions can be used.
+
+- main() Function: The primary block of code from where the execution of every C program starts.
+
+- printf() Function: A standard library function used to display text messages on the output screen.
+
+- return 0; Statement: Terminates the main() function and confirms to the operating system that the program ran properly.
+
+PROGRAM / PROCEDURE:
+Step 1: Downloading the Code::Blocks Installer
+
+- Open a web browser and visit the official website (codeblocks.org).
+
+- Navigate to the Downloads page and select Download the binary release.
+
+- Choose the setup file bundled with MinGW (such as codeblocks-20.03mingw-setup.exe), since MinGW includes the required GNU GCC compiler.
+
+Step 2: Installing the Software
+
+(The program code for this experiment is in the file Exp01_hello_world.c)
+
+Step 3: Verifying Compiler Setup
+
+- Open Code::Blocks from the desktop icon or Start menu.
+
+- In the top menu bar, click Settings -> Compiler.
+
+- Under Selected compiler, ensure GNU GCC Compiler is chosen, click Set as Default, and press OK.
+
+Step 4: Creating a New C Project and Writing Code
+
+- Click File -> New -> Project from the menu bar.
+
+- Choose Console application and click Go.
+
+- Click Next, select C as the programming language, and click Next.
+
+- Type a project name (e.g., FirstProgram), pick a folder path to save it, and click Next, then Finish.
+
+- On the left Management sidebar, expand Sources and double-click main.c.
+
+- Clear any default template code and type the following simplified program:

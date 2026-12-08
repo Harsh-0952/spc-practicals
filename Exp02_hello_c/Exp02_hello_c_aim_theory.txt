@@ -1,0 +1,35 @@
+EXPERIMENT NO. 2
+========================================
+AIM: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPT USED (THEORY): ·  Comments in C (// and /* ... */): Non-executable notes written inside source code to explain what the program does. Single-line comments start with //, while multi-line comments are enclosed between /* and */.
+
+- Header File (#include <stdio.h>): Includes the Standard Input/Output library so the program can use the printf() function.
+
+- main() Function: The starting point of every C program where execution begins. Using int main() returns an integer status code (0) to the operating system upon completion.
+
+- Basic C Syntax ({ }, ;, \n): Curly braces { } define the start and end of a function block, a semicolon ; marks the end of every statement, and \n moves the cursor to a new line.
+
+- printf() Function: A standard library function used to display text on the console screen.
+
+Program: Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new empty C file named hello_c.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code with Comments
+
+(The program code for this experiment is in the file Exp02_hello_c.c)
+
+Step 3: Experimenting with Basic Syntax (Optional Observation)
+
+- Without \n: Removing \n inside printf("Hello, C!"); prints the text without moving the cursor to the next line.
+
+- Missing Semicolon (;): Removing ; at the end of printf() causes a compilation syntax error (expected ';' before 'return').
+
+- Inside Comments: Anything written after // or inside /* ... */ is completely ignored by the compiler and does not affect the output.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile hello_c.c and run the executable.
+
+- The console window opens and displays "Hello, C!".

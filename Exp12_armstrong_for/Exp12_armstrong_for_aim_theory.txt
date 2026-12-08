@@ -1,0 +1,42 @@
+EXPERIMENT NO. 12
+========================================
+AIM: Create a program to check a number is Armstrong or not using for loop.
+
+CONCEPT USED (THEORY):
+
+- Armstrong Number: A number that equals the sum of cubes of its individual digits (for a 3-digit number). For example, 153 = 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153.
+
+- for Loop: A compact loop structure with initialization, condition, and update steps in one line (for (temp = num; temp != 0; temp = temp / 10)), used here to extract every digit of the number one by one.
+
+- Modulus (%) and Integer Division (/):
+
+- temp % 10 extracts the last digit of the number.
+
+- temp / 10 removes the last digit so the loop can process the next digit.
+
+- if-else Decision Statement: Compares the calculated sum with the original num to print whether the number is an Armstrong number or not.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named armstrong_for.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using for Loop
+
+(The program code for this experiment is in the file Exp12_armstrong_for.c)
+
+Step 3: Understand How the for Loop Extracts Digits
+
+- Pass 1 (temp = 153): digit = 153 % 10 = 3, sum = 0 + 27 = 27, temp becomes 153 / 10 = 15.
+
+- Pass 2 (temp = 15): digit = 15 % 10 = 5, sum = 27 + 125 = 152, temp becomes 15 / 10 = 1.
+
+- Pass 3 (temp = 1): digit = 1 % 10 = 1, sum = 152 + 1 = 153, temp becomes 1 / 10 = 0, and the loop ends.
+
+- Final Check: Since sum (153) matches num (153), it prints that 153 is an Armstrong number.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute armstrong_for.c.
+
+- Enter a 3-digit number (such as 153 or 370) in the console window to verify the result.

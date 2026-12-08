@@ -1,0 +1,66 @@
+EXPERIMENT NO. 22
+========================================
+CONCEPT USED (THEORY):
+
+1. One-Dimensional (1D) Array
+
+A 1D array is a collection of elements of the same data type stored in contiguous memory locations under a single name (for example, float marks[50];). Each element is accessed using a zero-based index (marks[0], marks[1], ..., marks[n - 1]).
+
+2. Calculating Total, Average, Highest, and Lowest in a 1D Array
+
+- Total & Average: A for loop adds every element (total = total + marks[i]), and dividing total by the number of students n gives the average.
+
+- Highest & Lowest: Both highest and lowest are initialized to the first array element (marks[0]). As the loop scans the remaining elements (i = 1 to n - 1), if (marks[i] > highest) updates highest, and if (marks[i] < lowest) updates lowest.
+
+3. Two-Dimensional (2D) Array (Matrix)
+
+A 2D array stores data in a grid of rows and columns (for example, int A[10][10];), accessed using two indices: A[row][column]. Nested for loops are used to read, process, and print 2D matrix elements.
+
+4. Matrix Addition Logic (C[i][j] = A[i][j] + B[i][j])
+
+Two matrices A and B of the same dimensions (rows × cols) are added by summing their corresponding elements at each row i and column j and storing the result in a third matrix C[i][j].
+
+5. Single Simplified Program Structure
+
+Both the 1D student marks analysis and the 2D matrix addition are written cleanly inside a single main() function without extra helper functions or pointers.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named arrays_marks_matrix.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code for 1D Array and 2D Matrix Addition
+
+(The program code for this experiment is in the file Exp22_marks_matrix_add.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Part 1 Walkthrough (1D Array with n = 4 Marks: 78, 92, 65, 85):
+
+- Sum & Average: total = 78 + 92 + 65 + 85 = 320.00, and average = 320.00 / 4 = 80.00.
+
+- Highest & Lowest Tracking:
+
+- Initially highest = 78 and lowest = 78.
+
+- At i = 1 (92): 92 > 78 updates highest = 92.
+
+- At i = 2 (65): 65 < 78 updates lowest = 65.
+
+- At i = 3 (85): Neither > 92 nor < 65, so highest stays 92.00 and lowest stays 65.00.
+
+Part 2 Walkthrough (2D Array with 2 × 2 Matrices):
+
+- Matrix A: [[1, 2], [3, 4]] and Matrix B: [[5, 6], [7, 8]].
+
+- Element-by-Element Addition:
+
+- C[0][0] = 1 + 5 = 6, C[0][1] = 2 + 6 = 8
+
+- C[1][0] = 3 + 7 = 10, C[1][1] = 4 + 8 = 12
+
+- Resulting Matrix C: [[6, 8], [10, 12]] printed neatly using tabs (\t).
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute arrays_marks_matrix.c. Enter the student marks and matrix elements in the console window to view both outputs clearly.

@@ -1,0 +1,74 @@
+EXPERIMENT NO. 29
+========================================
+AIM: Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+CONCEPT USED (THEORY):
+
+1. Structure (struct Employee) in C
+
+A struct groups multiple fields of different data types (such as employee ID, name, and monthly/quarterly salaries) under a single record type.
+
+2. Array of Structure (struct Employee emp[5])
+
+An array of structure creates multiple structure variables under one array name (emp[0] through emp[4]), allowing us to store and process records of five employees using a simple loop counter i (0 to 4).
+
+3. Array Within Structure (char name[50] and float salary[3])
+
+An array within structure means declaring one or more arrays as members inside the struct definition itself:
+
+- char name[50]; is a character array inside struct Employee to store each employee's name.
+
+- float salary[3]; is a numeric array inside struct Employee to store 3 monthly salaries (Month 1, Month 2, and Month 3) for each employee.
+
+4. Combining Both Concepts (emp[i].salary[j])
+
+When both concepts are used together, two indices are used with the dot (.) operator:
+
+- emp[i] selects the i^{\text{th}} employee from the array of structures (i = 0 to 4).
+
+- .salary[j] accesses the j^{\text{th}} salary entry from the array within that structure (j = 0 to 2).
+
+5. Simplified Single-Function Design
+
+The entire program—defining struct Employee, reading data for 5 employees and their 3 monthly salaries using nested for loops, calculating each employee's total salary, and displaying all records—is written cleanly inside main() without pointers or extra helper functions.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named employee_struct_arrays.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using Array of Structure and Array Within Structure
+
+(The program code for this experiment is in the file Exp29_employee_struct.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Outer Loop (i = 0 to 4 — Array of Structure emp[5]):
+
+The outer for loop processes one employee record per iteration (emp[0] for Employee 1 up to emp[4] for Employee 5):
+
+- Employee 1 (i = 0):
+
+- emp[0].empId = 101, emp[0].name = "Rohan"
+
+- Inner loop (j = 0 to 2 — Array Within Structure salary[3]):
+
+- j = 0: emp[0].salary[0] = 25000.00
+
+- j = 1: emp[0].salary[1] = 26000.00
+
+- j = 2: emp[0].salary[2] = 25500.00
+
+- emp[0].totalSalary accumulates 25000 + 26000 + 25500 = 76500.00.
+
+- Employees 2 to 5 (i = 1 to 4):
+
+- The exact same nested input and summation process repeats for emp[1], emp[2], emp[3], and emp[4].
+
+Tabular Display Loop (i = 0 to 4):
+
+The final for loop prints each employee's ID, name, all three elements of emp[i].salary[], and emp[i].totalSalary neatly aligned in rows.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute employee_struct_arrays.c. Enter the ID, first name, and 3 monthly salaries for each of the 5 employees in the console window to view the complete employee table.

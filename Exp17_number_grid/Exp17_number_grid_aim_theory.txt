@@ -1,0 +1,82 @@
+EXPERIMENT NO. 17
+========================================
+AIM: Write the program to print the following pattern (6×6 multiplication grid):
+
+1  2  3  4  5  6
+
+2  4  6  8  10 12
+
+3  6  9  12 15 18
+
+4  8  12 16 20 24
+
+5  10 15 20 25 30
+
+6  12 18 24 30 36
+
+CONCEPT USED (THEORY):
+
+1. Nested for Loops (2D Grid Traversal)
+
+A 2D number grid is printed using two nested for loops:
+
+- The outer loop (i) runs from 1 to 6 to control each row.
+
+- The inner loop (j) runs from 1 to 6 inside each row to print the 6 column values horizontally.
+
+2. Multiplication Pattern Formula (i * j)
+
+Looking at the grid, every cell at row i and column j holds the product i * j:
+
+- Row 1 (i = 1): 1×1, 1×2, 1×3, 1×4, 1×5, 1×6 -> 1 2 3 4 5 6
+
+- Row 2 (i = 2): 2×1, 2×2, 2×3, 2×4, 2×5, 2×6 -> 2 4 6 8 10 12
+
+- Row 6 (i = 6): 6×1, 6×2, 6×3, 6×4, 6×5, 6×6 -> 6 12 18 24 30 36
+
+3. Formatted Column Alignment (%-3d)
+
+Since some numbers have 1 digit (like 2, 6) and others have 2 digits (like 12, 36), using %-3d (left-aligned width of 3 spaces) or \t keeps all columns neatly aligned vertically.
+
+4. Simplified Single-Function Design
+
+The entire grid is generated directly inside main() using two simple counters (i and j) without extra helper functions or arrays.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named number_grid_pattern.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using Nested for Loops
+
+(The program code for this experiment is in the file Exp17_number_grid.c)
+
+Step 3: Row-by-Row Dry Run & Logic Walkthrough
+
+Row 1 (i = 1):
+
+Inner loop j runs from 1 to 6, printing 1*1, 1*2, 1*3, 1*4, 1*5, 1*6 -> 1 2 3 4 5 6
+
+Row 2 (i = 2):
+
+Inner loop j runs from 1 to 6, printing 2*1, 2*2, 2*3, 2*4, 2*5, 2*6 -> 2 4 6 8 10 12
+
+Row 3 (i = 3):
+
+Inner loop j runs from 1 to 6, printing 3*1, 3*2, 3*3, 3*4, 3*5, 3*6 -> 3 6 9 12 15 18
+
+Row 4 (i = 4):
+
+Inner loop j runs from 1 to 6, printing 4*1, 4*2, 4*3, 4*4, 4*5, 4*6 -> 4 8 12 16 20 24
+
+Row 5 (i = 5):
+
+Inner loop j runs from 1 to 6, printing 5*1, 5*2, 5*3, 5*4, 5*5, 5*6 -> 5 10 15 20 25 30
+
+Row 6 (i = 6):
+
+Inner loop j runs from 1 to 6, printing 6*1, 6*2, 6*3, 6*4, 6*5, 6*6 -> 6 12 18 24 30 36
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute number_grid_pattern.c. The 6×6 number pattern will appear neatly aligned in the console window.

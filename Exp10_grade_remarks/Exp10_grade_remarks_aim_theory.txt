@@ -1,0 +1,36 @@
+EXPERIMENT NO. 10
+========================================
+AIM: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPT USED (THEORY):
+
+- if-else and else-if Ladder: A multi-way decision-making structure used to check multiple conditions sequentially from top to bottom. As soon as one condition evaluates to true, its block runs and the remaining conditions are skipped.
+
+- switch-case Statement: A multi-branch selection statement that matches a single variable (such as char grade) against constant case labels and executes the matching block.
+
+- break Statement: Placed at the end of each case block to exit the switch statement immediately and prevent execution from falling through into the next case.
+
+- default Case: Acts as a fallback branch inside switch-case when none of the defined case values match.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named grade_remarks.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using else-if Ladder and switch-case
+
+(The program code for this experiment is in the file Exp10_grade_remarks.c)
+
+Step 3: Understand How else-if and switch-case Work Together
+
+- Input Validation First: The initial if (marks < 0 || marks > 100) filters out invalid numbers before checking grade ranges.
+
+- Top-Down Grade Check: Since conditions are checked from highest (>= 90) to lowest (>= 40), a score like 82 skips >= 90 and matches >= 75 to assign 'B'.
+
+- Clean Remarks Lookup: Passing grade into switch (grade) matches the exact character ('A', 'B', 'C', 'D', or 'F') and prints the corresponding remark.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute grade_remarks.c.
+
+- Enter marks between 0 and 100 in the console window to view the assigned grade and remark.

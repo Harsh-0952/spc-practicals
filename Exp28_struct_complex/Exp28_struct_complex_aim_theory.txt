@@ -1,0 +1,68 @@
+EXPERIMENT NO. 28
+========================================
+CONCEPT USED (THEORY):
+
+1. Structure (struct) for Complex Numbers
+
+A struct in C groups related variables under a single user-defined data type. A complex number has the mathematical form a + bi, consisting of two parts: a real part (float real) and an imaginary part (float imag). Defining struct Complex lets us represent each complex number (c1, c2, and sum) as one structured unit.
+
+2. Structure Definition Syntax
+
+C
+
+struct Complex {
+
+    float real;
+
+    float imag;
+
+};
+
+*(Note: The closing curly brace } of a structure definition ends with a semicolon ;.)*
+
+3. Mathematical Rule for Adding Two Complex Numbers
+
+When adding two complex numbers c_1 = (a_1 + b_1i) and c_2 = (a_2 + b_2i), their real parts are added together and their imaginary parts are added together separately:
+
+\text{sum.real} = c_1.\text{real} + c_2.\text{real}
+
+\text{sum.imag} = c_1.\text{imag} + c_2.\text{imag}
+
+4. Accessing Structure Members (Dot Operator .)
+
+Individual members of c1, c2, and sum are accessed using the dot (.) operator (c1.real, c1.imag, c2.real, c2.imag, sum.real, sum.imag).
+
+5. Simplified Single-Function Design
+
+The entire logic—defining struct Complex, reading the real and imaginary parts of two complex numbers, computing their sum, and formatting the output cleanly—runs inside main() without pointers or extra helper functions.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named Exp28_complex_numbers.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using struct Complex
+
+(The program code for this experiment is in the file Exp28_struct_complex.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+- Sample Input:
+
+- First Complex Number (c1): Real = 3.5, Imaginary = 4.2 (3.5 + 4.2i)
+
+- Second Complex Number (c2): Real = 2.1, Imaginary = 1.8 (2.1 + 1.8i)
+
+- Member-by-Member Addition:
+
+- sum.real = c1.real + c2.real = 3.5 + 2.1 = 5.6
+
+- sum.imag = c1.imag + c2.imag = 4.2 + 1.8 = 6.0
+
+- Sign Formatting Check (if (sum.imag >= 0)):
+
+- Since sum.imag (6.0) is greater than or equal to 0, the if block runs and formats the result cleanly as 5.60 + 6.00i (if sum.imag were negative, such as -2.5, the else block avoids printing + -2.50i and instead prints - 2.50i).
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute Exp28_complex_numbers.c. Enter the real and imaginary parts for both complex numbers in the console window to view their sum.

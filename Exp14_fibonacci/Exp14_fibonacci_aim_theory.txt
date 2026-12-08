@@ -1,0 +1,42 @@
+EXPERIMENT NO. 14
+========================================
+AIM: Implement a program to generate the Fibonacci series.
+
+CONCEPT USED (THEORY):
+
+- Fibonacci Series: A sequence of numbers starting with 0 and 1, where every subsequent term is the sum of the two preceding terms (0, 1, 1, 2, 3, 5, 8, 13, \dots).
+
+- for Loop: Used to repeat the addition and variable-swapping steps n times to generate and print the requested number of terms.
+
+- Three-Variable Swapping Logic (first, second, next):
+
+- first and second store the previous two terms (0 and 1 initially).
+
+- next = first + second computes the upcoming term.
+
+- Updating first = second and second = next shifts the values forward for the next iteration.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named fibonacci_series.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code to Generate the Fibonacci Series
+
+(The program code for this experiment is in the file Exp14_fibonacci.c)
+
+Step 3: Understand How the Series Generates Step-by-Step
+
+- Iteration 1 (i = 1): Prints first (0), calculates next = 0 + 1 = 1, shifts first = 1 and second = 1.
+
+- Iteration 2 (i = 2): Prints first (1), calculates next = 1 + 1 = 2, shifts first = 1 and second = 2.
+
+- Iteration 3 (i = 3): Prints first (1), calculates next = 1 + 2 = 3, shifts first = 2 and second = 3.
+
+- Continuing the Pattern: This repeats until all n terms are printed cleanly on one line.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute fibonacci_series.c.
+
+- Enter the number of terms (for example, 7) in the console window to view the generated Fibonacci series.

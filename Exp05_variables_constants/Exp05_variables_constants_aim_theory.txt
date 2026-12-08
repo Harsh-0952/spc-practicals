@@ -1,0 +1,50 @@
+EXPERIMENT NO. 5
+========================================
+AIM: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+CONCEPT USED (THEORY):
+
+- Basic Data Types (int, float, char):
+
+- int stores whole numbers without decimals (e.g., 10, 25).
+
+- float stores single-precision decimal numbers (e.g., 85.5, 3.14).
+
+- char stores a single character enclosed in single quotes (e.g., 'A', 'C').
+
+- Constants (const keyword and #define): Fixed values that cannot be changed during program execution.
+
+- Variable Naming Conventions:
+
+- Variable names can contain letters, digits, and underscores (_), and must begin with a letter or an underscore.
+
+- Spaces, special symbols (@, #, ), and C keywords (int, return) are invalid, and names are case-sensitive (marks and Marks are treated as different variables).
+
+- Variable Scope (Global vs. Local):
+
+- Global Variables: Declared outside main() and accessible anywhere in the program.
+
+- Local Variables: Declared inside main() or a { } block and accessible only within that specific block.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named variables_scope.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code for Data Types, Constants, Naming, and Scope
+
+(The program code for this experiment is in the file Exp05_variables_constants.c)
+
+Step 3: Observe Naming Rules and Variable Scope
+
+- Valid vs. Invalid Names: studentAge, _subjectMarks, and grade1 compile cleanly, whereas starting a variable with a number (1num) or adding spaces (my marks) produces a compiler error.
+
+- Scope Behavior: globalRollNo works both inside main() and inside the inner { } block, while blockVar exists only inside its inner { } block.
+
+- Constant Protection: Trying to reassign MAX_MARKS = 200; later in the code triggers a read-only variable error.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute variables_scope.c.
+
+- The console window opens and displays the values of all variables, constants, and scope tests.

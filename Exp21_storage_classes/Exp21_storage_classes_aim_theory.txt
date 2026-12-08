@@ -1,0 +1,80 @@
+EXPERIMENT NO. 21
+========================================
+AIM: Experiment with auto, static, register, and extern variables.
+
+CONCEPT USED (THEORY):
+
+1. Storage Classes in C
+
+A storage class defines four key properties of a variable: where it is stored (RAM or CPU register), its default initial value, its scope (where it can be accessed), and its lifetime (how long it stays in memory).
+
+2. auto (Automatic Storage Class)
+
+- The default storage class for all local variables declared inside a function or { } block.
+
+- Stored in RAM with a garbage (unpredictable) initial value if not explicitly initialized.
+
+- Created when the block starts and destroyed as soon as the block exits.
+
+3. static (Static Storage Class)
+
+- Retains its value across multiple function calls or loop iterations instead of resetting each time.
+
+- Stored in RAM with a default initial value of 0.
+
+- Its scope remains local to the block/function where it is declared, while its lifetime lasts until the entire program terminates.
+
+4. register (Register Storage Class)
+
+- Requests the compiler to store a frequently used variable (such as a loop counter) inside a high-speed CPU register instead of regular RAM for faster access.
+
+- Scope and lifetime are identical to auto variables, and the address-of operator (&) cannot be applied to a register variable.
+
+5. extern (External Storage Class)
+
+- Used to declare a reference to a global variable defined outside main() (or in another file) so it can be shared and modified across different blocks or functions.
+
+- Stored in RAM with a default initial value of 0 and remains alive throughout the entire program run.
+
+6. Comparison Table of Storage Classes
+
+| Storage Class | Storage Location | Default Value | Scope | Lifetime |
+| auto | RAM (Memory) | Garbage | Local to block | Till end of block |
+| static | RAM (Memory) | 0 | Local to block | Entire program |
+| register | CPU Register | Garbage | Local to block | Till end of block |
+| extern | RAM (Memory) | 0 | Global (All blocks) | Entire program |
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named storage_classes.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Demonstrating All Four Storage Classes
+
+(The program code for this experiment is in the file Exp21_storage_classes.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+1. auto and extern Behavior:
+
+- auto int a = 10 exists locally inside main() and holds 10.
+
+- extern int globalVar links directly to int globalVar = 50 declared at the top of the file. Adding 25 updates the shared global value to 75.
+
+2. register Loop Counter Behavior:
+
+- register int i hints the compiler to place i in a CPU register while counting 1, 2, and 3 in the for loop.
+
+3. auto vs. static Across Three Calls to demoCounter():
+
+- Call 1: Both autoCount and staticCount start at 1, print 1 and 1, and increment to 2. When Call 1 finishes, autoCount is destroyed, while staticCount stays in memory as 2.
+
+- Call 2: autoCount is recreated fresh as 1, whereas staticCount resumes from 2. It prints 1 and 2, then increments to 2 and 3.
+
+- Call 3: autoCount resets to 1 again, while staticCount resumes from 3. It prints 1 and 3.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute storage_classes.c. The console window will clearly display the behavior of auto, extern, register, and static variables.
+
+Experiment N0.22

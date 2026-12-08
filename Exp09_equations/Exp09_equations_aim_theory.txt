@@ -1,0 +1,34 @@
+EXPERIMENT NO. 9
+========================================
+AIM: Write a program to evaluate each of the following equations: (i) V = u + at (ii) S = ut + 1/2at^2 (iii) T = 2a + sqrt(b) + 9c (iv) H = sqrt(b^2 + p^2)
+
+CONCEPT USED (THEORY):
+
+- Math Header File (#include <math.h>): Provides built-in mathematical functions such as sqrt() for calculating square roots and pow() for raising a number to a power.
+
+- sqrt() Function: Computes the square root of a non-negative number (for example, sqrt(b) calculates sqrt(b)).
+
+- Arithmetic Expressions & Operator Precedence: In C, multiplication (*) and division (/) are evaluated before addition (+), and parentheses () are used to group terms accurately. Using 0.5 instead of 1/2 avoids integer division truncation (since 1 / 2 evaluates to 0 in integer arithmetic).
+
+- Floating-Point Variables (float): Used to store decimal inputs and accurate equation results.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named evaluate_equations.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code to Evaluate the Equations
+
+(The program code for this experiment is in the file Exp09_equations.c)
+
+Step 3: Understand the Formula Conversions in C
+
+- Avoiding 1 / 2 Integer Error: Writing 1 / 2 in C gives 0 because both 1 and 2 are integers; writing 0.5 (or 1.0 / 2.0) ensures accurate decimal multiplication.
+
+- Simple Squaring (t * t, b * b, p * p): Multiplying a variable by itself is simpler and faster than calling pow(t, 2), while sqrt() from <math.h> handles the square roots cleanly.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute evaluate_equations.c.
+
+- Enter sample values for u, a, t and b, c, p in the console window to view the results of all four equations.

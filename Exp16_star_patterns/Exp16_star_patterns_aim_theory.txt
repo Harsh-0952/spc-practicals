@@ -1,0 +1,88 @@
+EXPERIMENT NO. 16
+========================================
+AIM: Write a program to print the following patterns: a) Left-aligned right-angled triangle of stars (6 rows) b) Right-aligned right-angled triangle of stars (6 rows)
+
+CONCEPT USED (THEORY):
+
+1. Nested for Loops
+
+Pattern printing in C uses nested for loops—one loop placed inside another. The outer loop controls the total number of rows (lines) printed vertically, while the inner loop(s) control the number of spaces and stars (*) printed horizontally on each row.
+
+2. General Structure of Nested Loops
+
+C
+
+for (i = 1; i <= rows; i++) {          // Outer loop for rows
+
+    for (j = 1; j <= i; j++) {         // Inner loop for columns
+
+        printf("* ");
+
+    }
+
+    printf("\n");                      // Moves cursor to the next row
+
+}
+
+3. Logic for Pattern (a) — Left-Aligned Star Triangle
+
+- Total rows = 6 (i runs from 1 to 6).
+
+- In row i, exactly i stars are printed separated by spaces (j runs from 1 to i).
+
+- After printing all stars for row i, printf("\n") moves to the next line.
+
+4. Logic for Pattern (b) — Right-Aligned Star Triangle
+
+- Total rows = 6 (i runs from 1 to 6).
+
+- Each row needs leading spaces before the stars so the triangle aligns to the right.
+
+- In row i, the first inner loop prints (6 - i) double spaces (" "), and the second inner loop prints i stars ("* ").
+
+5. Single Combined Program
+
+Both patterns are printed sequentially inside a single simplified main() function without extra user-defined functions.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named star_patterns.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using Nested for Loops
+
+(The program code for this experiment is in the file Exp16_star_patterns.c)
+
+Step 3: Row-by-Row Dry Run & Logic Walkthrough
+
+Pattern (a) Walkthrough (rows = 6):
+
+- Row 1 (i = 1): Inner loop j runs 1 time -> prints *
+
+- Row 2 (i = 2): Inner loop j runs 2 times -> prints * *
+
+- Row 3 (i = 3): Inner loop j runs 3 times -> prints * * *
+
+- Row 4 (i = 4): Inner loop j runs 4 times -> prints * * * *
+
+- Row 5 (i = 5): Inner loop j runs 5 times -> prints * * * * *
+
+- Row 6 (i = 6): Inner loop j runs 6 times -> prints * * * * * *
+
+Pattern (b) Walkthrough (rows = 6):
+
+- Row 1 (i = 1): Prints 5 double spaces (6 - 1 = 5), then 1 star -> *
+
+- Row 2 (i = 2): Prints 4 double spaces (6 - 2 = 4), then 2 stars -> * *
+
+- Row 3 (i = 3): Prints 3 double spaces (6 - 3 = 3), then 3 stars -> * * *
+
+- Row 4 (i = 4): Prints 2 double spaces (6 - 4 = 2), then 4 stars -> * * * *
+
+- Row 5 (i = 5): Prints 1 double space (6 - 5 = 1), then 5 stars -> * * * * *
+
+- Row 6 (i = 6): Prints 0 double spaces (6 - 6 = 0), then 6 stars -> * * * * * *
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute star_patterns.c. Both Pattern (a) and Pattern (b) will appear in the console window.

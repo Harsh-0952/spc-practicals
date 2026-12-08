@@ -1,0 +1,78 @@
+EXPERIMENT NO. 27
+========================================
+AIM: Create a program to add two distances in inch & feet using the concept of structures.
+
+CONCEPT USED (THEORY):
+
+1. Structure (struct) for Composite Measurements
+
+A struct in C groups related variables of different data types under a single unit. Since a distance measurement consists of two parts—whole feet (int feet) and remaining inches (float inch)—defining struct Distance lets us store each distance cleanly in a single structure variable (d1, d2, and sum).
+
+2. Structure Definition Syntax
+
+C
+
+struct Distance {
+
+    int feet;
+
+    float inch;
+
+};
+
+*(Note: The closing curly brace } of a structure definition must always end with a semicolon ;.)*
+
+3. Unit Conversion Rule (1 Foot = 12 Inches)
+
+When adding two distances, we first add the feet together (sum.feet = d1.feet + d2.feet) and the inches together (sum.inch = d1.inch + d2.inch). If the resulting sum.inch reaches or exceeds 12.0, every 12 inches must be carried over into sum.feet:
+
+- while (sum.inch >= 12.0) (or if for single carry-over): subtract 12.0 from sum.inch and increment sum.feet by 1.
+
+- Using a while loop handles even large inch inputs (such as 28 inches) accurately.
+
+4. Accessing Structure Members (Dot Operator .)
+
+Individual fields of d1, d2, and sum are accessed and updated using the dot (.) operator (d1.feet, d1.inch, sum.feet, sum.inch).
+
+5. Simplified Single-Function Design
+
+The entire program—defining struct Distance, reading two distances, adding them with inch-to-feet carry-over conversion, and printing the final result—is written inside main() without pointers or extra helper functions.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named add_distances_struct.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using struct Distance
+
+(The program code for this experiment is in the file Exp27_struct_distance.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Sample Input:
+
+- First Distance (d1): 5 feet 8.5 inches (d1.feet = 5, d1.inch = 8.5)
+
+- Second Distance (d2): 4 feet 6.2 inches (d2.feet = 4, d2.inch = 6.2)
+
+Step-by-Step Calculation:
+
+- Initial Addition:
+
+- sum.feet = 5 + 4 = 9
+
+- sum.inch = 8.5 + 6.2 = 14.7
+
+- Inch-to-Feet Carry-Over (while (sum.inch >= 12.0)):
+
+- Pass 1: Since 14.7 >= 12.0 is true, sum.inch becomes 14.7 - 12.0 = 2.7 and sum.feet increments from 9 to 10.
+
+- Pass 2: Now 2.7 >= 12.0 is false, so the while loop ends.
+
+- Final Result: 10 feet 2.70 inches.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute add_distances_struct.c. Enter the feet and inches for both distances in the console window to verify the converted sum.
+EXPERIMENT NO. 28
+========================================

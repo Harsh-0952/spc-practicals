@@ -1,0 +1,38 @@
+EXPERIMENT NO. 7
+========================================
+AIM: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPT USED (THEORY):
+
+- Arithmetic Operators (+, -, *, /, %): Perform basic mathematical calculations on numbers.
+
+- Relational Operators (==, !=, >, <, >=, <=): Compare two values and return 1 if the condition is true or 0 if it is false.
+
+- Logical Operators (&&, ||, !): Combine or invert conditions (&& for Logical AND, || for Logical OR, ! for Logical NOT) and return 1 (true) or 0 (false).
+
+- Assignment Operators (=, +=, -=, *=, /=): Assign or update the value stored inside a variable.
+
+- Increment & Decrement Operators (++, --): Increase (++) or decrease (--) a variable's value by 1.
+
+- Bitwise Operators (&, |, ^, <<, >>): Perform operations directly on the binary bits of integer values (Bitwise AND, OR, XOR, Left Shift, and Right Shift).
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named operators_demo.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code for All Operators
+
+(The program code for this experiment is in the file Exp07_all_operators.c)
+
+Step 3: Understand the Results
+
+- True/False Output: C does not have a built-in boolean print format, so relational and logical operators print 1 for true and 0 for false.
+
+- Bitwise Operations: 10 in binary is 1010 and 4 is 0100. Comparing each bit gives 0 (0000) for &, 14 (1110) for |, and 14 (1110) for ^. Shifting 10 left by 1 bit doubles it to 20, while shifting right by 1 bit halves it to 5.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute operators_demo.c.
+
+- The console window opens and displays the output of all six operator categories clearly.

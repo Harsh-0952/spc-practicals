@@ -1,0 +1,40 @@
+EXPERIMENT NO. 13
+========================================
+AIM: Create a program to count the digits in a number and then print the reverse of the number also.
+
+CONCEPT USED (THEORY):
+
+- while Loop: Repeatedly runs a block of code while temp != 0 to process one digit of the number in each iteration.
+
+- Modulus Operator (%): temp % 10 extracts the last digit of the current number.
+
+- Integer Division (/): temp / 10 removes the last digit from the number after it has been counted and added to the reverse.
+
+- Digit Counter (count): An integer variable initialized to 0 that increments by 1 (count++) each time a digit is removed.
+
+- Number Reversal Formula (rev = rev * 10 + digit): Shifts existing digits in rev one place to the left by multiplying by 10 and appends the newly extracted last digit.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named count_reverse.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code to Count Digits and Reverse a Number
+
+(The program code for this experiment is in the file Exp13_count_reverse.c)
+
+Step 3: Understand How Counting and Reversing Work Together
+
+- Pass 1 (temp = 1234): digit = 4, rev = 0 * 10 + 4 = 4, count = 1, temp = 123.
+
+- Pass 2 (temp = 123): digit = 3, rev = 4 * 10 + 3 = 43, count = 2, temp = 12.
+
+- Pass 3 (temp = 12): digit = 2, rev = 43 * 10 + 2 = 432, count = 3, temp = 1.
+
+- Pass 4 (temp = 1): digit = 1, rev = 432 * 10 + 1 = 4321, count = 4, temp = 0, and the loop ends.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute count_reverse.c.
+
+- Enter an integer (such as 1234) in the console window to view both the digit count and the reversed number.

@@ -1,0 +1,92 @@
+EXPERIMENT NO. 26
+========================================
+AIM: Implement a structure for student details. Store multiple students in an array and display their information.
+
+CONCEPT USED (THEORY):
+
+1. Structure (struct) in C
+
+A struct (structure) is a user-defined data type that groups variables of different data types (such as int, char[], and float) under a single name to represent a complete record. For a student record, struct Student bundles rollNo, name, and marks together.
+
+2. Structure Definition Syntax
+
+struct Student {
+
+    int rollNo;
+
+    char name[50];
+
+    float marks;
+
+};
+
+*(Note: The closing curly brace } of a structure definition must always end with a semicolon ;.)*
+
+3. Array of Structures (struct Student s[50])
+
+Instead of declaring separate variables for each student (s1, s2, s3), declaring an array of structures (struct Student s[50];) allows storing details of multiple students in contiguous memory locations using an index i (0 to n - 1).
+
+4. Accessing Structure Members (Dot Operator .)
+
+Individual fields of each student record inside the array are accessed using the dot (.) operator:
+
+- s[i].rollNo accesses the roll number of the i^{\text{th}} student.
+
+- s[i].name accesses the name string of the i^{\text{th}} student.
+
+- s[i].marks accesses the marks of the i^{\text{th}} student.
+
+5. Simplified Single-Function Design
+
+The entire program—defining struct Student, reading records into the structure array using a for loop, and displaying them in a clean formatted table—is written inside main() without pointers or extra helper functions.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named student_structure_array.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using struct and Array of Structures
+
+(The program code for this experiment is in the file Exp26_struct_students.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Sample Input (n = 3 Students):
+
+- Iteration 1 (i = 0, Student 1):
+
+- s[0].rollNo = 101
+
+- s[0].name = "Aarav"
+
+s[0].marks = 88.50
+
+All three fields are stored together in index 0 of array s.
+
+- Iteration 2 (i = 1, Student 2):
+
+- s[1].rollNo = 102
+
+- s[1].name = "Riya"
+
+s[1].marks = 94.00
+
+Stored together in index 1 of array s.
+
+- Iteration 3 (i = 2, Student 3):
+
+- s[2].rollNo = 103
+
+- s[2].name = "Kabir"
+
+s[2].marks = 79.25
+
+Stored together in index 2 of array s.
+
+Output Loop (i = 0 to 2):
+
+The second for loop iterates from i = 0 to 2 and prints s[i].rollNo, s[i].name, and s[i].marks separated by tabs (\t\t) so every student's information aligns neatly under its column header.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute student_structure_array.c. Enter the number of students and their roll numbers, first names, and marks in the console window to view the formatted student records.

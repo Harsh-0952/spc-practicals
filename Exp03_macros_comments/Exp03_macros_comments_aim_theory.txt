@@ -1,0 +1,34 @@
+EXPERIMENT NO. 3
+========================================
+AIM: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+CONCEPT USED (THEORY):
+
+- Preprocessor Directives (#): Instructions processed by the C preprocessor before actual compilation begins. Every preprocessor directive starts with the # symbol and does not end with a semicolon ;.
+
+- File Inclusion (#include <stdio.h>): Instructs the preprocessor to insert the contents of the Standard Input/Output header file into the program so functions like printf() can be used.
+
+- Macros (#define): Used to define symbolic constants or short text substitutions throughout the code. Before compilation, the preprocessor replaces every occurrence of the macro name with its defined value.
+
+- Comments (// and /* ... */): Non-executable notes ignored by the compiler. They are used to document code or temporarily disable lines of code during testing without deleting them.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new empty C file named macros_demo.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using #define and Comments
+
+(The program code for this experiment is in the file Exp03_macros_comments.c)
+
+Step 3: Observe the Effect of Macros and Comments
+
+- Macro Replacement: Before compiling, the preprocessor automatically replaces PI with 3.14, RADIUS with 5, and COURSE with "B.Tech CSE".
+
+- Effect of Comments: The multi-line header comment, single-line notes, and the commented-out printf() statement are stripped out before compilation, so "This line will not appear in the output." is never printed.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute the program.
+
+- The console window opens and displays the course name, radius, and calculated area.

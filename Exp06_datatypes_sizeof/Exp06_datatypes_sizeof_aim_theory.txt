@@ -1,0 +1,34 @@
+EXPERIMENT NO. 6
+========================================
+AIM:  Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+CONCEPT USED (THEORY):
+
+- Primary Data Types (char, int, float, double): Define the type of value stored in a variable—characters (char), integers (int), single-precision decimals (float), and double-precision decimals (double).
+
+- Type Modifiers (short, long, signed, unsigned): Keywords placed before basic data types to change the memory size or range of values a variable can hold (for example, unsigned int stores only non-negative numbers, while long int stores larger integers).
+
+- sizeof() Operator: A built-in compile-time operator that returns the memory size (in bytes) occupied by a data type or variable.
+
+- Arithmetic Operators (+, -, *, /, %): Basic operators used to perform addition, subtraction, multiplication, division, and modulus (remainder) operations.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named datatypes_sizeof.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code for Data Types, Modifiers, sizeof(), and Arithmetic
+
+(The program code for this experiment is in the file Exp06_datatypes_sizeof.c)
+
+Step 3: Observe Data Type Sizes and Arithmetic Behavior
+
+- Memory Sizes (sizeof): On most 64-bit Windows systems using MinGW GCC, char takes 1 byte, short int takes 2 bytes, int and float take 4 bytes, and double takes 8 bytes (exact byte counts can vary slightly by compiler and OS).
+
+- Integer Division & Modulus: Because both a and b are integers (20 and 6), a / b gives the integer quotient 3, while a % b gives the remainder 2.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute datatypes_sizeof.c.
+
+- The console window opens and displays the variable values, memory sizes, and arithmetic results.

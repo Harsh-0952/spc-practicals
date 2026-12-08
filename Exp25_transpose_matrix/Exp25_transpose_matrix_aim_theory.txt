@@ -1,0 +1,74 @@
+EXPERIMENT NO. 25
+========================================
+AIM: Use array concept to find transpose of a Matrix.
+
+CONCEPT USED (THEORY):
+
+1. Two-Dimensional (2D) Array Representation
+
+A matrix of order m \times n (having rows rows and cols columns) is stored in C using a 2D array such as int matrix[10][10]. Each element is located using two indices: matrix[i][j], where i represents the row index and j represents the column index.
+
+2. Mathematical Definition of Transpose of a Matrix (A^T)
+
+The transpose of a matrix is obtained by interchanging its rows into columns and its columns into rows:
+
+- If the original matrix A has order \text{rows} \times \text{cols}, its transpose T will have order \text{cols} \times \text{rows}.
+
+Every element at position (i, j) in the original matrix moves to position (j, i) in the transposed matrix:
+
+T[j][i] = A[i][j]
+
+3. Nested for Loops for Transposing and Printing
+
+- Reading & Transposing: Two nested for loops iterate through all rows (i = 0 to rows - 1) and columns (j = 0 to cols - 1) to assign transpose[j][i] = matrix[i][j].
+
+- Displaying the Transposed Matrix: Because rows and columns are swapped, the outer loop for printing transpose runs cols times (i = 0 to cols - 1) and the inner loop runs rows times (j = 0 to rows - 1).
+
+4. Simplified Single-Function Design
+
+The entire logic runs inside main() using standard 2D arrays and nested for loops without extra helper functions or pointers.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named transpose_matrix.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using 2D Arrays
+
+(The program code for this experiment is in the file Exp25_transpose_matrix.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Sample Input (rows = 2, cols = 3):
+
+Original 2 × 3 Matrix:
+
+Plaintext
+
+10  20  30
+
+40  50  60
+
+Index-by-Index Swapping (transpose[j][i] = matrix[i][j]):
+
+- Row 0 (i = 0):
+
+- j = 0: transpose[0][0] = matrix[0][0] = 10
+
+- j = 1: transpose[1][0] = matrix[0][1] = 20
+
+- j = 2: transpose[2][0] = matrix[0][2] = 30
+
+- Row 1 (i = 1):
+
+- j = 0: transpose[0][1] = matrix[1][0] = 40
+
+- j = 1: transpose[1][1] = matrix[1][1] = 50
+
+- j = 2: transpose[2][1] = matrix[1][2] = 60
+
+Resulting 3 × 2 Transposed Matrix:
+
+Row 1 of the original matrix becomes Column 1 of the transpose, and Row 2 becomes Column 2:
+
+Step 4: Compile and Run the Program Press F9 (or click Build and Run on the toolbar) to compile and execute transpose_matrix.c. Enter the number of rows, columns, and matrix elements in the console window to view both the original matrix and its transpose.

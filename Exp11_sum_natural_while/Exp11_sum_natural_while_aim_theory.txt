@@ -1,0 +1,36 @@
+EXPERIMENT NO. 11
+========================================
+AIM: Create a program using while loop to print the sum of first n natural numbers.
+
+CONCEPT USED (THEORY):
+
+- while Loop: An entry-controlled loop that repeatedly executes a block of code as long as a given condition remains true. The condition is checked before each iteration.
+
+- Natural Numbers: Positive counting integers starting from 1 (1, 2, 3, \dots, n).
+
+- Accumulator Variable (sum): A variable initialized to 0 that keeps adding each number (sum = sum + i) during every pass of the loop.
+
+- Loop Counter (i): A counter variable initialized to 1 and incremented by 1 (i++) in each iteration until it exceeds n.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+- Launch Code::Blocks (or VS Code) and create a new C source file named sum_natural_while.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using while Loop
+
+(The program code for this experiment is in the file Exp11_sum_natural_while.c)
+
+Step 3: Understand How the while Loop Works
+
+- Initialization: i starts at 1 and sum starts at 0.
+
+- Condition & Execution: For n = 5, the loop runs while i <= 5, adding 1 + 2 + 3 + 4 + 5 step-by-step into sum (15).
+
+- Termination: Once i increments to 6, the condition 6 <= 5 becomes false and the loop stops cleanly.
+
+Step 4: Compile and Run the Program
+
+- Press F9 (or click Build and Run on the toolbar) to compile and execute sum_natural_while.c.
+
+- Enter a positive integer n in the console window to view the sum of the first n natural numbers.

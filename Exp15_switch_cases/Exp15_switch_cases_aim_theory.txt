@@ -1,0 +1,93 @@
+EXPERIMENT NO. 15
+========================================
+AIM: Write the following programs using switch-case statement:
+
+(i) To check that an input alphabet is vowel or consonant
+
+(ii) To check whether a number is positive, negative or zero
+
+CONCEPT USED (THEORY):
+
+1. Multi-Way Selection (switch-case Statement)
+
+A switch-case statement evaluates a single integer or character expression and compares its value against multiple constant case labels. When a match is found, the statements inside that case block run until a break statement is encountered.
+
+2. General Syntax of switch-case
+
+switch (expression) {
+
+    case constant1:
+
+        // statements
+
+        break;
+
+    case constant2:
+
+        // statements
+
+        break;
+
+    default:
+
+        // fallback statements
+
+}
+
+3. Grouped case Labels (Fall-Through Technique)
+
+Multiple case labels can be stacked one below another without break statements in between so they share the same block of code. This is useful for matching both lowercase ('a', 'e', 'i', 'o', 'u') and uppercase ('A', 'E', 'I', 'O', 'U') vowels together.
+
+4. Relational Expressions Inside switch()
+
+In C, relational expressions such as (num > 0) or (num < 0) evaluate to an integer (1 for true or 0 for false). Passing these expressions into nested switch blocks lets you check positive, negative, and zero numbers without using if-else.
+
+5. Role of break and default
+
+- break: Immediately exits the switch block after the matching case executes.
+
+- default: Executes when the expression does not match any of the listed case values.
+
+Part (i): Program to Check Whether an Input Alphabet is Vowel or Consonant
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named vowel_consonant_switch.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using switch-case
+
+(The program code for this experiment is in the file Exp15_switch_cases.c)
+
+Step 3: Dry Run and Logic Walkthrough (Part i)
+
+- Case 1 (Input = 'E'): switch (ch) matches case 'E':, falls through the remaining vowel cases ('I', 'O', 'U'), prints 'E' is a Vowel., and exits at break;.
+
+- Case 2 (Input = 'k'): 'k' does not match any of the 10 vowel cases, so control jumps directly to default: and prints 'k' is a Consonant..
+
+Step 4: Compile and Run Part (i)
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute vowel_consonant_switch.c. Test with both a vowel (such as E) and a consonant (such as k) in the console window.
+
+Part (ii): Program to Check Whether a Number is Positive, Negative, or Zero
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a second C source file named pos_neg_zero_switch.c (or replace the code in main.c after capturing the first screenshot).
+
+Step 2: Write the Simplified C Code Using switch-case
+
+(The program code for this experiment is in the file Exp15_switch_cases.c)
+
+Step 3: Dry Run and Logic Walkthrough (Part ii)
+
+- Test Case 1 (Input = 25): (num > 0) evaluates to 1 (true). The outer switch matches case 1: and prints 25 is a Positive number..
+
+- Test Case 2 (Input = -14): (num > 0) evaluates to 0 (false), entering outer case 0:. Inside it, (num < 0) evaluates to 1 (true), matching inner case 1: and printing -14 is a Negative number..
+
+- Test Case 3 (Input = 0): Both (num > 0) and (num < 0) evaluate to 0 (false), matching inner case 0: and printing The entered number is Zero..
+
+Step 4: Compile and Run Part (ii)
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute pos_neg_zero_switch.c. Enter positive, negative, and zero values in the console window to verify all three branches.

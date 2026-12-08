@@ -1,0 +1,58 @@
+EXPERIMENT NO. 19
+========================================
+AIM: Write program to Display Prime Numbers Between Intervals Using Function.
+
+CONCEPT USED (THEORY):
+
+1. Prime Number Definition
+
+A prime number is a natural number greater than 1 that has exactly two positive divisors: 1 and itself (for example, 2, 3, 5, 7, 11, 13). Numbers less than or equal to 1 (0, 1, and negative integers) are not prime.
+
+2. User-Defined Function in C (checkPrime)
+
+Breaking a task into a dedicated user-defined function makes the program modular and easy to read. Because the aim explicitly requires using a function, we define a simple function int checkPrime(int num) that accepts a single integer and returns:
+
+- 1 if the number is prime.
+
+- 0 if the number is not prime.
+
+3. Function Declaration, Definition, and Call
+
+- Function Declaration (Prototype): int checkPrime(int num); informs the compiler about the function name, return type, and parameter before main().
+
+- Function Call: Inside main(), a for loop iterates from start to end and calls checkPrime(i) for every number in the interval.
+
+- Function Definition: Contains the divisor-checking loop (for (j = 2; j <= num / 2; j++)) using the modulus operator (num % j == 0).
+
+4. Handling Swapped Intervals
+
+If the user enters a starting limit larger than the ending limit (for example, 50 and 10), a simple temporary variable swaps start and end so the loop still runs properly.
+
+PROGRAM / PROCEDURE:
+Step 1: Open Your IDE and Create a Source File
+
+Launch Code::Blocks (or VS Code) and create a new C source file named prime_interval_function.c (or open main.c inside a new Console Application project).
+
+Step 2: Write the Simplified C Code Using a User-Defined Function
+
+(The program code for this experiment is in the file Exp19_prime_interval.c)
+
+Step 3: Step-by-Step Dry Run & Logic Walkthrough
+
+Input Interval (start = 10, end = 30):
+
+The for loop in main() passes each integer i from 10 to 30 into checkPrime(i):
+
+- When i = 10: Inside checkPrime(10), j = 2 gives 10 % 2 == 0. The function immediately returns 0 (not prime), so 10 is skipped.
+
+- When i = 11: Inside checkPrime(11), j runs from 2 to 5 (11 / 2). None of 2, 3, 4, 5 divide 11 evenly, so the loop finishes and returns 1 (prime). main() prints 11.
+
+- When i = 12: 12 % 2 == 0 returns 0 (not prime), skipped.
+
+- When i = 13: No divisors between 2 and 6, returns 1 (prime), prints 13.
+
+- Continuing till 30: The remaining primes 17, 19, 23, and 29 return 1 and get printed on the same line.
+
+Step 4: Compile and Run the Program
+
+Press F9 (or click Build and Run on the toolbar) to compile and execute prime_interval_function.c. Enter two interval limits (such as 10 30) in the console window to view all prime numbers between them.
